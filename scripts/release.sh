@@ -47,7 +47,7 @@ ditto -c -k --keepParent "$app" "$out/DevDuster-macos.zip"
 signature=$("$sparkle_bin/sign_update" "$out/DevDuster-macos.zip")
 [[ "$signature" =~ 'sparkle:edSignature="([^"]+)" length="([0-9]+)"' ]] || { echo "Could not sign the zip: $signature"; exit 1; }
 scripts/update_appcast.py "$appcast" "$version" "$build" "$minimum_os" "${match[2]}" "${match[1]}" \
-  "https://github.com/Appentium/DevDuster/releases/download/$tag/DevDuster-macos.zip"
+  "https://github.com/DevDuster/DevDuster/releases/download/$tag/DevDuster-macos.zip"
 
 sed -i '' -E -e "s/^  version \".*\"/  version \"$version\"/" -e "s/^  sha256 \".*\"/  sha256 \"$(shasum -a 256 "$out/DevDuster-macos.zip" | cut -d' ' -f1)\"/" Casks/devduster.rb
 

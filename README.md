@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Appentium/DevDuster/releases/latest/download/DevDuster-macos.zip"><b>Download for Mac</b></a> · <a href="https://github.com/Appentium/DevDuster/releases/latest/download/DevDuster-Setup-x64.exe"><b>Download for Windows</b></a> · <a href="https://devduster.com">devduster.com</a>
+  <a href="https://github.com/DevDuster/DevDuster/releases/latest/download/DevDuster-macos.zip"><b>Download for Mac</b></a> · <a href="https://github.com/DevDuster/DevDuster/releases/latest/download/DevDuster-Setup-x64.exe"><b>Download for Windows</b></a> · <a href="https://devduster.com">devduster.com</a>
 </p>
 
 <p align="center">
@@ -66,14 +66,14 @@ General Mac cleaners skip most developer data or treat it as a black box. A deve
 
 ### macOS
 
-1. Download `DevDuster-macos.zip` from the [latest release](https://github.com/Appentium/DevDuster/releases/latest), unzip it, and move **DevDuster.app** to `/Applications`.
+1. Download `DevDuster-macos.zip` from the [latest release](https://github.com/DevDuster/DevDuster/releases/latest), unzip it, and move **DevDuster.app** to `/Applications`.
 2. Open it and grant **Full Disk Access** when asked, so it can measure caches in protected folders.
 3. Optional: to use the **System** section, allow DevDuster's helper under **System Settings → General → Login Items & Extensions**.
 
 Or with Homebrew:
 
 ```bash
-brew tap appentium/devduster https://github.com/Appentium/DevDuster
+brew tap appentium/devduster https://github.com/DevDuster/DevDuster
 brew trust --cask appentium/devduster/devduster
 brew install --cask devduster
 ```
@@ -82,7 +82,7 @@ Requires macOS 14 Sonoma or later, on Apple silicon or Intel. The app is signed 
 
 ### Windows
 
-Download [`DevDuster-Setup-x64.exe`](https://github.com/Appentium/DevDuster/releases/latest/download/DevDuster-Setup-x64.exe) from the latest release and run it. It installs for your user account without an admin prompt, adds DevDuster to the Start menu, and can put `duster` on your PATH. Uninstall it from **Settings → Apps**. Requires Windows 10 22H2 or later, or Windows 11. More in [Windows](#windows).
+Download [`DevDuster-Setup-x64.exe`](https://github.com/DevDuster/DevDuster/releases/latest/download/DevDuster-Setup-x64.exe) from the latest release and run it. It installs for your user account without an admin prompt, adds DevDuster to the Start menu, and can put `duster` on your PATH. Uninstall it from **Settings → Apps**. Requires Windows 10 22H2 or later, or Windows 11. More in [Windows](#windows).
 
 ### Command line (macOS)
 
@@ -160,7 +160,7 @@ The Store version and the GitHub installer are built from the same code. Setting
 | Updates | Automatic | Run a newer Setup |
 | Signed | By Microsoft | Not yet (SmartScreen asks once) |
 
-The x64 installer ships in the same release as the Mac app: download [`DevDuster-Setup-x64.exe`](https://github.com/Appentium/DevDuster/releases/latest/download/DevDuster-Setup-x64.exe) from the [latest release](https://github.com/Appentium/DevDuster/releases/latest). It installs into `%LOCALAPPDATA%\Programs\DevDuster` (or Program Files if you choose all users). To update, run a newer Setup over it. It has none of the Store limits in the table above. It is not code-signed yet, so Windows SmartScreen asks for confirmation the first time (More info → Run anyway). There are no automatic updates. The same app is also attached as a portable folder, `DevDuster-windows-x64.zip`.
+The x64 installer ships in the same release as the Mac app: download [`DevDuster-Setup-x64.exe`](https://github.com/DevDuster/DevDuster/releases/latest/download/DevDuster-Setup-x64.exe) from the [latest release](https://github.com/DevDuster/DevDuster/releases/latest). It installs into `%LOCALAPPDATA%\Programs\DevDuster` (or Program Files if you choose all users). To update, run a newer Setup over it. It has none of the Store limits in the table above. It is not code-signed yet, so Windows SmartScreen asks for confirmation the first time (More info → Run anyway). There are no automatic updates. The same app is also attached as a portable folder, `DevDuster-windows-x64.zip`.
 
 To build the installer, install [Inno Setup 6](https://jrsoftware.org/isinfo.php) (`winget install JRSoftware.InnoSetup`), then:
 
@@ -179,4 +179,4 @@ MIT, see `LICENSE`.
 
 ## Support
 
-Found a bug or want a rule for another tool? [Open an issue](https://github.com/Appentium/DevDuster/issues). For anything else, including security reports, email [info@devduster.com](mailto:info@devduster.com).
+Found a bug or want a rule for another tool? [Open an issue](https://github.com/DevDuster/DevDuster/issues). For anything else, including security reports, email [info@devduster.com](mailto:info@devduster.com).
