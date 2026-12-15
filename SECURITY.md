@@ -8,7 +8,7 @@ Only the latest release of DevDuster gets security fixes. Please update before r
 
 Please do not open a public issue for a security problem.
 
-Report it privately through https://devduster.com/contact.html with:
+Report it privately on GitHub at https://github.com/DevDuster/DevDuster/security/advisories/new, or through https://devduster.com/contact.html, with:
 
 - what the problem is and what an attacker could do with it
 - steps to reproduce
